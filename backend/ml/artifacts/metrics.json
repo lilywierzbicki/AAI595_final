@@ -1,0 +1,1171 @@
+{
+ "generated_at": "2026-11-04T23:54:49Z",
+ "environment": {
+  "python": "3.13.9",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.4"
+ },
+ "nhanes": {
+  "model_id": "nhanes_prevalent_cvd_experimental",
+  "model_version": "0.1.0-experimental",
+  "preprocessing_version": "nhanes-harmonized-v1",
+  "seed": 42,
+  "outcome": "Self-reported, physician-diagnosed cardiovascular disease at the time of the NHANES interview (any of: heart failure, coronary heart disease, angina, heart attack, stroke). Cross-sectional prevalence, not future risk.",
+  "population": "US civilian non-institutionalized adults aged 30\u201379 with complete data (NHANES 2017\u2013March 2020).",
+  "features": [
+   "age",
+   "sex_male",
+   "bmi",
+   "smoking_current",
+   "smoking_former",
+   "diabetes",
+   "hypertension",
+   "activity_level"
+  ],
+  "feature_definitions": {
+   "age": "years (RIDAGEYR)",
+   "sex_male": "1 = male (RIAGENDR)",
+   "bmi": "measured BMI, kg/m\u00b2 (BMXBMI)",
+   "smoking_current": "smoked \u2265100 cigarettes and now smokes every day or some days (SMQ020/SMQ040)",
+   "smoking_former": "smoked \u2265100 cigarettes, now not at all",
+   "diabetes": "ever told by a doctor (DIQ010; borderline = no)",
+   "hypertension": "ever told high blood pressure (BPQ020)",
+   "activity_level": "leisure-time moderate + 2\u00d7vigorous minutes/week: 0 <60, 1 60\u2013149, 2 \u2265150 (questionnaire wording differs between cycles)"
+  },
+  "data": {
+   "development": {
+    "name": "NHANES 2017\u2013March 2020 pre-pandemic",
+    "url": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?Cycle=2017-2020",
+    "license": "Public domain (US federal government work, CDC/NCHS). Cite NCHS as the data source.",
+    "files": [
+     "P_DEMO",
+     "P_MCQ",
+     "P_SMQ",
+     "P_DIQ",
+     "P_BPQ",
+     "P_BMX",
+     "P_PAQ"
+    ],
+    "flow": {
+     "participants_in_files": 15560,
+     "aged_30_79": 7172,
+     "outcome_known": 7136,
+     "complete_cases": 6531,
+     "outcome_prevalence": 0.12463634971673557
+    },
+    "survey_weight": "WTMECPRP"
+   },
+   "external_validation": {
+    "name": "NHANES August 2021\u2013August 2023",
+    "url": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?Cycle=2021-2023",
+    "license": "Public domain (US federal government work, CDC/NCHS). Cite NCHS as the data source.",
+    "files": [
+     "DEMO_L",
+     "MCQ_L",
+     "SMQ_L",
+     "DIQ_L",
+     "BPQ_L",
+     "BMX_L",
+     "PAQ_L"
+    ],
+    "flow": {
+     "participants_in_files": 11933,
+     "aged_30_79": 6380,
+     "outcome_known": 6345,
+     "complete_cases": 4922,
+     "outcome_prevalence": 0.1261682242990654
+    },
+    "survey_weight": "WTMEC2YR"
+   }
+  },
+  "split": {
+   "train": 3918,
+   "validation": 1306,
+   "test": 1307,
+   "method": "stratified random split 60/20/20 of unique participants (one record per SEQN, so no person appears in two sets)"
+  },
+  "selection_rule": "Logistic regression unless another candidate improves validation AUROC by \u22650.01 with no worse validation Brier score.",
+  "candidates": {
+   "logistic_regression": {
+    "best_params": {
+     "clf__C": 0.1
+    },
+    "cv_log_loss": 0.3048,
+    "val_auroc": 0.7813,
+    "val_brier": 0.0956,
+    "fit_seconds": 0.1,
+    "test_auroc_trained_on_train_only": 0.8009
+   },
+   "random_forest": {
+    "best_params": {
+     "max_depth": 8,
+     "min_samples_leaf": 25
+    },
+    "cv_log_loss": 0.3095,
+    "val_auroc": 0.7734,
+    "val_brier": 0.0966,
+    "fit_seconds": 8.7,
+    "test_auroc_trained_on_train_only": 0.795
+   },
+   "xgboost": {
+    "best_params": {
+     "max_depth": 2,
+     "n_estimators": 200
+    },
+    "cv_log_loss": 0.3097,
+    "val_auroc": 0.7756,
+    "val_brier": 0.0965,
+    "fit_seconds": 2.7,
+    "test_auroc_trained_on_train_only": 0.8044
+   },
+   "lightgbm": {
+    "best_params": {
+     "n_estimators": 200,
+     "num_leaves": 7
+    },
+    "cv_log_loss": 0.3175,
+    "val_auroc": 0.7654,
+    "val_brier": 0.0977,
+    "fit_seconds": 5.2,
+    "test_auroc_trained_on_train_only": 0.8017
+   },
+   "svm_rbf": {
+    "best_params": {
+     "clf__C": 0.5
+    },
+    "cv_log_loss": 0.3703,
+    "val_auroc": 0.5641,
+    "val_brier": 0.1073,
+    "fit_seconds": 5.8,
+    "test_auroc_trained_on_train_only": 0.6466
+   }
+  },
+  "selected_algorithm": "logistic_regression",
+  "threshold": {
+   "value": 0.0938,
+   "method": "Youden's J on the validation set (used only for sensitivity/specificity reporting)"
+  },
+  "class_imbalance": "No resampling or class weights, to preserve probability calibration; AUPRC reported alongside AUROC.",
+  "internal_test": {
+   "n": 1307,
+   "events": 163,
+   "prevalence": 0.1247,
+   "auroc": 0.801,
+   "auroc_ci95": [
+    0.7678,
+    0.833
+   ],
+   "auprc": 0.3739,
+   "auprc_ci95": [
+    0.3024,
+    0.4506
+   ],
+   "brier": 0.0934,
+   "brier_ci95": [
+    0.0815,
+    0.1041
+   ],
+   "calibration": {
+    "slope": 1.008,
+    "meanObservedMinusPredicted": -0.0007,
+    "deciles": [
+     {
+      "bin": 1,
+      "n": 131,
+      "meanPredicted": 0.0122,
+      "observed": 0.0076
+     },
+     {
+      "bin": 2,
+      "n": 131,
+      "meanPredicted": 0.02,
+      "observed": 0.0305
+     },
+     {
+      "bin": 3,
+      "n": 130,
+      "meanPredicted": 0.0296,
+      "observed": 0.0
+     },
+     {
+      "bin": 4,
+      "n": 131,
+      "meanPredicted": 0.0436,
+      "observed": 0.0382
+     },
+     {
+      "bin": 5,
+      "n": 130,
+      "meanPredicted": 0.0628,
+      "observed": 0.0462
+     },
+     {
+      "bin": 6,
+      "n": 131,
+      "meanPredicted": 0.0911,
+      "observed": 0.1298
+     },
+     {
+      "bin": 7,
+      "n": 131,
+      "meanPredicted": 0.1284,
+      "observed": 0.1527
+     },
+     {
+      "bin": 8,
+      "n": 130,
+      "meanPredicted": 0.1766,
+      "observed": 0.1923
+     },
+     {
+      "bin": 9,
+      "n": 131,
+      "meanPredicted": 0.2591,
+      "observed": 0.2366
+     },
+     {
+      "bin": 10,
+      "n": 131,
+      "meanPredicted": 0.4294,
+      "observed": 0.4122
+     }
+    ]
+   },
+   "at_threshold": {
+    "threshold": 0.0938,
+    "sensitivity": 0.8405,
+    "specificity": 0.6206,
+    "precision": 0.2399,
+    "recall": 0.8405,
+    "f1": 0.3733,
+    "confusion_matrix": {
+     "tn": 710,
+     "fp": 434,
+     "fn": 26,
+     "tp": 137
+    }
+   },
+   "survey_weighted_auroc": 0.7852
+  },
+  "internal_test_subgroups": {
+   "female": {
+    "n": 672,
+    "events": 63,
+    "auroc": 0.759,
+    "auroc_ci95": [
+     0.708,
+     0.8088
+    ],
+    "brier": 0.0805,
+    "meanPredicted": 0.1014,
+    "observed": 0.0938
+   },
+   "male": {
+    "n": 635,
+    "events": 100,
+    "auroc": 0.8205,
+    "auroc_ci95": [
+     0.7757,
+     0.8632
+    ],
+    "brier": 0.1069,
+    "meanPredicted": 0.1507,
+    "observed": 0.1575
+   },
+   "age_30_44": {
+    "n": 399,
+    "events": 6,
+    "note": "Too few events (<10) for reliable metrics"
+   },
+   "age_45_59": {
+    "n": 404,
+    "events": 53,
+    "auroc": 0.7368,
+    "auroc_ci95": [
+     0.6625,
+     0.807
+    ],
+    "brier": 0.1072,
+    "meanPredicted": 0.0879,
+    "observed": 0.1312
+   },
+   "age_60_79": {
+    "n": 504,
+    "events": 104,
+    "auroc": 0.7298,
+    "auroc_ci95": [
+     0.6724,
+     0.7827
+    ],
+    "brier": 0.1447,
+    "meanPredicted": 0.2304,
+    "observed": 0.2063
+   }
+  },
+  "external_validation": {
+   "n": 4922,
+   "events": 621,
+   "prevalence": 0.1262,
+   "auroc": 0.8129,
+   "auroc_ci95": [
+    0.7965,
+    0.8294
+   ],
+   "auprc": 0.3658,
+   "auprc_ci95": [
+    0.3327,
+    0.4042
+   ],
+   "brier": 0.093,
+   "brier_ci95": [
+    0.0872,
+    0.0987
+   ],
+   "calibration": {
+    "slope": 1.094,
+    "meanObservedMinusPredicted": 0.001,
+    "deciles": [
+     {
+      "bin": 1,
+      "n": 493,
+      "meanPredicted": 0.0115,
+      "observed": 0.0061
+     },
+     {
+      "bin": 2,
+      "n": 492,
+      "meanPredicted": 0.0194,
+      "observed": 0.0142
+     },
+     {
+      "bin": 3,
+      "n": 492,
+      "meanPredicted": 0.0303,
+      "observed": 0.0183
+     },
+     {
+      "bin": 4,
+      "n": 492,
+      "meanPredicted": 0.0456,
+      "observed": 0.0407
+     },
+     {
+      "bin": 5,
+      "n": 492,
+      "meanPredicted": 0.0659,
+      "observed": 0.0671
+     },
+     {
+      "bin": 6,
+      "n": 492,
+      "meanPredicted": 0.0912,
+      "observed": 0.0833
+     },
+     {
+      "bin": 7,
+      "n": 492,
+      "meanPredicted": 0.1301,
+      "observed": 0.1199
+     },
+     {
+      "bin": 8,
+      "n": 492,
+      "meanPredicted": 0.187,
+      "observed": 0.1972
+     },
+     {
+      "bin": 9,
+      "n": 492,
+      "meanPredicted": 0.263,
+      "observed": 0.2764
+     },
+     {
+      "bin": 10,
+      "n": 493,
+      "meanPredicted": 0.4074,
+      "observed": 0.4381
+     }
+    ]
+   },
+   "at_threshold": {
+    "threshold": 0.0938,
+    "sensitivity": 0.8406,
+    "specificity": 0.6194,
+    "precision": 0.2418,
+    "recall": 0.8406,
+    "f1": 0.3755,
+    "confusion_matrix": {
+     "tn": 2664,
+     "fp": 1637,
+     "fn": 99,
+     "tp": 522
+    }
+   },
+   "survey_weighted_auroc": 0.8261
+  },
+  "external_validation_subgroups": {
+   "female": {
+    "n": 2719,
+    "events": 271,
+    "auroc": 0.8074,
+    "auroc_ci95": [
+     0.7806,
+     0.8308
+    ],
+    "brier": 0.078,
+    "meanPredicted": 0.1067,
+    "observed": 0.0997
+   },
+   "male": {
+    "n": 2203,
+    "events": 350,
+    "auroc": 0.8068,
+    "auroc_ci95": [
+     0.7829,
+     0.8289
+    ],
+    "brier": 0.1115,
+    "meanPredicted": 0.148,
+    "observed": 0.1589
+   },
+   "age_30_44": {
+    "n": 1320,
+    "events": 24,
+    "auroc": 0.7205,
+    "auroc_ci95": [
+     0.6061,
+     0.8222
+    ],
+    "brier": 0.0174,
+    "meanPredicted": 0.0256,
+    "observed": 0.0182
+   },
+   "age_45_59": {
+    "n": 1251,
+    "events": 128,
+    "auroc": 0.7596,
+    "auroc_ci95": [
+     0.7195,
+     0.8011
+    ],
+    "brier": 0.0839,
+    "meanPredicted": 0.0897,
+    "observed": 0.1023
+   },
+   "age_60_79": {
+    "n": 2351,
+    "events": 469,
+    "auroc": 0.7476,
+    "auroc_ci95": [
+     0.7225,
+     0.7698
+    ],
+    "brier": 0.1402,
+    "meanPredicted": 0.2,
+    "observed": 0.1995
+   }
+  },
+  "logistic_coefficients": {
+   "age": {
+    "coef_per_sd": 0.7242,
+    "sd": 13.3828,
+    "mean": 53.4282,
+    "odds_ratio_per_unit": 1.0556
+   },
+   "sex_male": {
+    "coef_per_sd": 0.1532,
+    "sd": 0.4997,
+    "mean": 0.4818,
+    "odds_ratio_per_unit": 1.3588
+   },
+   "bmi": {
+    "coef_per_sd": 0.0665,
+    "sd": 7.6345,
+    "mean": 30.4465,
+    "odds_ratio_per_unit": 1.0087
+   },
+   "smoking_current": {
+    "coef_per_sd": 0.2464,
+    "sd": 0.394,
+    "mean": 0.1922,
+    "odds_ratio_per_unit": 1.8687
+   },
+   "smoking_former": {
+    "coef_per_sd": 0.2369,
+    "sd": 0.4302,
+    "mean": 0.2452,
+    "odds_ratio_per_unit": 1.7343
+   },
+   "diabetes": {
+    "coef_per_sd": 0.2661,
+    "sd": 0.3801,
+    "mean": 0.1752,
+    "odds_ratio_per_unit": 2.0137
+   },
+   "hypertension": {
+    "coef_per_sd": 0.5131,
+    "sd": 0.4926,
+    "mean": 0.4144,
+    "odds_ratio_per_unit": 2.8338
+   },
+   "activity_level": {
+    "coef_per_sd": -0.1194,
+    "sd": 0.9024,
+    "mean": 0.7397,
+    "odds_ratio_per_unit": 0.876
+   }
+  },
+  "notes": [
+   "Metrics are unweighted unless labelled survey-weighted; NHANES uses a complex sample design.",
+   "Self-reported diagnoses are subject to recall error and under-diagnosis.",
+   "External validation uses a later NHANES cycle (temporal validation) with slightly different physical activity questions.",
+   "SHAP attributions describe the model's arithmetic, not causes."
+  ]
+ },
+ "uci": {
+  "model_id": "uci_cleveland_research",
+  "outcome": "Angiographic coronary artery disease (>50% diameter narrowing in any major vessel; num > 0)",
+  "population": "Patients referred for coronary angiography at the Cleveland Clinic (1981\u20131984); external sites: Hungarian Institute of Cardiology, University Hospitals Zurich/Basel, VA Long Beach.",
+  "features": [
+   "age",
+   "sex",
+   "cp",
+   "trestbps",
+   "chol",
+   "fbs",
+   "restecg",
+   "thalach",
+   "exang",
+   "oldpeak"
+  ],
+  "data": {
+   "name": "UCI Heart Disease (id 45)",
+   "url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "n_cleveland": 303,
+   "prevalence_cleveland": 0.4587
+  },
+  "served": false,
+  "why_not_served": "Requires exercise-test and chest-pain-type inputs from a referred, symptomatic population; applying it to the general public would be inappropriate.",
+  "models": {
+   "logistic_regression": {
+    "cv_auroc_train": 0.8615,
+    "test": {
+     "n": 91,
+     "events": 42,
+     "prevalence": 0.4615,
+     "auroc": 0.897,
+     "auroc_ci95": [
+      0.8278,
+      0.9652
+     ],
+     "auprc": 0.8934,
+     "auprc_ci95": [
+      0.8001,
+      0.9692
+     ],
+     "brier": 0.1375,
+     "brier_ci95": [
+      0.1017,
+      0.1718
+     ],
+     "calibration": {
+      "slope": 1.532,
+      "meanObservedMinusPredicted": 0.0179,
+      "deciles": [
+       {
+        "bin": 1,
+        "n": 9,
+        "meanPredicted": 0.0662,
+        "observed": 0.1111
+       },
+       {
+        "bin": 2,
+        "n": 9,
+        "meanPredicted": 0.1343,
+        "observed": 0.0
+       },
+       {
+        "bin": 3,
+        "n": 9,
+        "meanPredicted": 0.2,
+        "observed": 0.1111
+       },
+       {
+        "bin": 4,
+        "n": 9,
+        "meanPredicted": 0.2698,
+        "observed": 0.2222
+       },
+       {
+        "bin": 5,
+        "n": 9,
+        "meanPredicted": 0.3527,
+        "observed": 0.3333
+       },
+       {
+        "bin": 6,
+        "n": 10,
+        "meanPredicted": 0.4643,
+        "observed": 0.5
+       },
+       {
+        "bin": 7,
+        "n": 8,
+        "meanPredicted": 0.5707,
+        "observed": 0.375
+       },
+       {
+        "bin": 8,
+        "n": 9,
+        "meanPredicted": 0.6392,
+        "observed": 1.0
+       },
+       {
+        "bin": 9,
+        "n": 9,
+        "meanPredicted": 0.7913,
+        "observed": 1.0
+       },
+       {
+        "bin": 10,
+        "n": 10,
+        "meanPredicted": 0.9084,
+        "observed": 0.9
+       }
+      ]
+     },
+     "at_threshold": {
+      "threshold": 0.5681,
+      "sensitivity": 0.6905,
+      "specificity": 0.9592,
+      "precision": 0.9355,
+      "recall": 0.6905,
+      "f1": 0.7945,
+      "confusion_matrix": {
+       "tn": 47,
+       "fp": 2,
+       "fn": 13,
+       "tp": 29
+      }
+     }
+    },
+    "external": {
+     "hungarian": {
+      "n": 294,
+      "prevalence": 0.3605,
+      "auroc": 0.8769,
+      "brier": 0.1317
+     },
+     "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "auroc": 0.7239,
+      "brier": 0.1685
+     },
+     "va_long_beach": {
+      "n": 200,
+      "prevalence": 0.745,
+      "auroc": 0.7271,
+      "brier": 0.1788
+     }
+    }
+   },
+   "random_forest": {
+    "cv_auroc_train": 0.8681,
+    "test": {
+     "n": 91,
+     "events": 42,
+     "prevalence": 0.4615,
+     "auroc": 0.8892,
+     "auroc_ci95": [
+      0.8236,
+      0.9495
+     ],
+     "auprc": 0.8741,
+     "auprc_ci95": [
+      0.7756,
+      0.9516
+     ],
+     "brier": 0.1452,
+     "brier_ci95": [
+      0.1146,
+      0.1761
+     ],
+     "calibration": {
+      "slope": 1.83,
+      "meanObservedMinusPredicted": 0.017,
+      "deciles": [
+       {
+        "bin": 1,
+        "n": 9,
+        "meanPredicted": 0.1064,
+        "observed": 0.0
+       },
+       {
+        "bin": 2,
+        "n": 9,
+        "meanPredicted": 0.1602,
+        "observed": 0.0
+       },
+       {
+        "bin": 3,
+        "n": 10,
+        "meanPredicted": 0.219,
+        "observed": 0.2
+       },
+       {
+        "bin": 4,
+        "n": 8,
+        "meanPredicted": 0.295,
+        "observed": 0.25
+       },
+       {
+        "bin": 5,
+        "n": 9,
+        "meanPredicted": 0.3987,
+        "observed": 0.3333
+       },
+       {
+        "bin": 6,
+        "n": 9,
+        "meanPredicted": 0.4666,
+        "observed": 0.5556
+       },
+       {
+        "bin": 7,
+        "n": 10,
+        "meanPredicted": 0.5413,
+        "observed": 0.6
+       },
+       {
+        "bin": 8,
+        "n": 8,
+        "meanPredicted": 0.604,
+        "observed": 0.75
+       },
+       {
+        "bin": 9,
+        "n": 9,
+        "meanPredicted": 0.7529,
+        "observed": 1.0
+       },
+       {
+        "bin": 10,
+        "n": 10,
+        "meanPredicted": 0.8699,
+        "observed": 0.9
+       }
+      ]
+     },
+     "at_threshold": {
+      "threshold": 0.5592,
+      "sensitivity": 0.5714,
+      "specificity": 0.9388,
+      "precision": 0.8889,
+      "recall": 0.5714,
+      "f1": 0.6957,
+      "confusion_matrix": {
+       "tn": 46,
+       "fp": 3,
+       "fn": 18,
+       "tp": 24
+      }
+     }
+    },
+    "external": {
+     "hungarian": {
+      "n": 294,
+      "prevalence": 0.3605,
+      "auroc": 0.8838,
+      "brier": 0.1342
+     },
+     "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "auroc": 0.762,
+      "brier": 0.1817
+     },
+     "va_long_beach": {
+      "n": 200,
+      "prevalence": 0.745,
+      "auroc": 0.7497,
+      "brier": 0.1849
+     }
+    }
+   },
+   "xgboost": {
+    "cv_auroc_train": 0.8403,
+    "test": {
+     "n": 91,
+     "events": 42,
+     "prevalence": 0.4615,
+     "auroc": 0.8829,
+     "auroc_ci95": [
+      0.8181,
+      0.9447
+     ],
+     "auprc": 0.8772,
+     "auprc_ci95": [
+      0.7892,
+      0.9507
+     ],
+     "brier": 0.1424,
+     "brier_ci95": [
+      0.0975,
+      0.1868
+     ],
+     "calibration": {
+      "slope": 0.904,
+      "meanObservedMinusPredicted": 0.0282,
+      "deciles": [
+       {
+        "bin": 1,
+        "n": 9,
+        "meanPredicted": 0.0282,
+        "observed": 0.0
+       },
+       {
+        "bin": 2,
+        "n": 9,
+        "meanPredicted": 0.0558,
+        "observed": 0.0
+       },
+       {
+        "bin": 3,
+        "n": 10,
+        "meanPredicted": 0.0936,
+        "observed": 0.3
+       },
+       {
+        "bin": 4,
+        "n": 8,
+        "meanPredicted": 0.1557,
+        "observed": 0.125
+       },
+       {
+        "bin": 5,
+        "n": 9,
+        "meanPredicted": 0.2738,
+        "observed": 0.3333
+       },
+       {
+        "bin": 6,
+        "n": 10,
+        "meanPredicted": 0.4475,
+        "observed": 0.7
+       },
+       {
+        "bin": 7,
+        "n": 8,
+        "meanPredicted": 0.6337,
+        "observed": 0.375
+       },
+       {
+        "bin": 8,
+        "n": 9,
+        "meanPredicted": 0.7505,
+        "observed": 0.7778
+       },
+       {
+        "bin": 9,
+        "n": 9,
+        "meanPredicted": 0.8963,
+        "observed": 0.8889
+       },
+       {
+        "bin": 10,
+        "n": 10,
+        "meanPredicted": 0.9663,
+        "observed": 1.0
+       }
+      ]
+     },
+     "at_threshold": {
+      "threshold": 0.3793,
+      "sensitivity": 0.8333,
+      "specificity": 0.7755,
+      "precision": 0.7609,
+      "recall": 0.8333,
+      "f1": 0.7955,
+      "confusion_matrix": {
+       "tn": 38,
+       "fp": 11,
+       "fn": 7,
+       "tp": 35
+      }
+     }
+    },
+    "external": {
+     "hungarian": {
+      "n": 294,
+      "prevalence": 0.3605,
+      "auroc": 0.8714,
+      "brier": 0.137
+     },
+     "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "auroc": 0.7217,
+      "brier": 0.1579
+     },
+     "va_long_beach": {
+      "n": 200,
+      "prevalence": 0.745,
+      "auroc": 0.7361,
+      "brier": 0.1768
+     }
+    }
+   },
+   "lightgbm": {
+    "cv_auroc_train": 0.8427,
+    "test": {
+     "n": 91,
+     "events": 42,
+     "prevalence": 0.4615,
+     "auroc": 0.8712,
+     "auroc_ci95": [
+      0.7991,
+      0.9389
+     ],
+     "auprc": 0.8618,
+     "auprc_ci95": [
+      0.7734,
+      0.9364
+     ],
+     "brier": 0.1588,
+     "brier_ci95": [
+      0.1109,
+      0.21
+     ],
+     "calibration": {
+      "slope": 0.783,
+      "meanObservedMinusPredicted": 0.0466,
+      "deciles": [
+       {
+        "bin": 1,
+        "n": 9,
+        "meanPredicted": 0.0146,
+        "observed": 0.0
+       },
+       {
+        "bin": 2,
+        "n": 9,
+        "meanPredicted": 0.04,
+        "observed": 0.0
+       },
+       {
+        "bin": 3,
+        "n": 10,
+        "meanPredicted": 0.0809,
+        "observed": 0.2
+       },
+       {
+        "bin": 4,
+        "n": 8,
+        "meanPredicted": 0.1182,
+        "observed": 0.25
+       },
+       {
+        "bin": 5,
+        "n": 9,
+        "meanPredicted": 0.2182,
+        "observed": 0.4444
+       },
+       {
+        "bin": 6,
+        "n": 10,
+        "meanPredicted": 0.4371,
+        "observed": 0.8
+       },
+       {
+        "bin": 7,
+        "n": 9,
+        "meanPredicted": 0.591,
+        "observed": 0.2222
+       },
+       {
+        "bin": 8,
+        "n": 8,
+        "meanPredicted": 0.7533,
+        "observed": 0.75
+       },
+       {
+        "bin": 9,
+        "n": 9,
+        "meanPredicted": 0.8947,
+        "observed": 0.8889
+       },
+       {
+        "bin": 10,
+        "n": 10,
+        "meanPredicted": 0.9779,
+        "observed": 1.0
+       }
+      ]
+     },
+     "at_threshold": {
+      "threshold": 0.3029,
+      "sensitivity": 0.8333,
+      "specificity": 0.7143,
+      "precision": 0.7143,
+      "recall": 0.8333,
+      "f1": 0.7692,
+      "confusion_matrix": {
+       "tn": 35,
+       "fp": 14,
+       "fn": 7,
+       "tp": 35
+      }
+     }
+    },
+    "external": {
+     "hungarian": {
+      "n": 294,
+      "prevalence": 0.3605,
+      "auroc": 0.8679,
+      "brier": 0.135
+     },
+     "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "auroc": 0.7087,
+      "brier": 0.1928
+     },
+     "va_long_beach": {
+      "n": 200,
+      "prevalence": 0.745,
+      "auroc": 0.7434,
+      "brier": 0.1755
+     }
+    }
+   },
+   "svm_rbf": {
+    "cv_auroc_train": 0.8614,
+    "test": {
+     "n": 91,
+     "events": 42,
+     "prevalence": 0.4615,
+     "auroc": 0.862,
+     "auroc_ci95": [
+      0.7803,
+      0.9442
+     ],
+     "auprc": 0.833,
+     "auprc_ci95": [
+      0.6996,
+      0.9545
+     ],
+     "brier": 0.1418,
+     "brier_ci95": [
+      0.0991,
+      0.1848
+     ],
+     "calibration": {
+      "slope": 1.11,
+      "meanObservedMinusPredicted": 0.0271,
+      "deciles": [
+       {
+        "bin": 1,
+        "n": 9,
+        "meanPredicted": 0.0699,
+        "observed": 0.1111
+       },
+       {
+        "bin": 2,
+        "n": 9,
+        "meanPredicted": 0.1099,
+        "observed": 0.2222
+       },
+       {
+        "bin": 3,
+        "n": 9,
+        "meanPredicted": 0.1496,
+        "observed": 0.1111
+       },
+       {
+        "bin": 4,
+        "n": 9,
+        "meanPredicted": 0.1899,
+        "observed": 0.0
+       },
+       {
+        "bin": 5,
+        "n": 9,
+        "meanPredicted": 0.2837,
+        "observed": 0.3333
+       },
+       {
+        "bin": 6,
+        "n": 10,
+        "meanPredicted": 0.4457,
+        "observed": 0.4
+       },
+       {
+        "bin": 7,
+        "n": 9,
+        "meanPredicted": 0.6226,
+        "observed": 0.6667
+       },
+       {
+        "bin": 8,
+        "n": 8,
+        "meanPredicted": 0.722,
+        "observed": 1.0
+       },
+       {
+        "bin": 9,
+        "n": 9,
+        "meanPredicted": 0.8107,
+        "observed": 0.8889
+       },
+       {
+        "bin": 10,
+        "n": 10,
+        "meanPredicted": 0.9176,
+        "observed": 0.9
+       }
+      ]
+     },
+     "at_threshold": {
+      "threshold": 0.5307,
+      "sensitivity": 0.7381,
+      "specificity": 0.898,
+      "precision": 0.8611,
+      "recall": 0.7381,
+      "f1": 0.7949,
+      "confusion_matrix": {
+       "tn": 44,
+       "fp": 5,
+       "fn": 11,
+       "tp": 31
+      }
+     }
+    },
+    "external": {
+     "hungarian": {
+      "n": 294,
+      "prevalence": 0.3605,
+      "auroc": 0.8803,
+      "brier": 0.1342
+     },
+     "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "auroc": 0.7826,
+      "brier": 0.1522
+     },
+     "va_long_beach": {
+      "n": 200,
+      "prevalence": 0.745,
+      "auroc": 0.7244,
+      "brier": 0.1853
+     }
+    }
+   }
+  }
+ },
+ "runtime_seconds": 45.1
+}

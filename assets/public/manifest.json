@@ -1,0 +1,227 @@
+{
+  "version": "1",
+  "generatedBy": "asset pipeline; source images: Higgsfield Nano Banana Pro 2K; processing: assets/tools/*.py",
+  "assets": [
+    {
+      "id": "heart-ref-threequarter",
+      "role": "reference",
+      "path": "/assets/heart/heart-threequarter.webp",
+      "mobilePath": "/assets/heart/heart-threequarter@mobile.webp",
+      "width": 1117,
+      "height": 1689,
+      "bytes": 93568,
+      "critical": true,
+      "usage": "Primary heart reference (anterior three-quarter). Transparent cut-out. Use as: (a) the loader-to-hero poster that cross-fades into the live 3D heart at the same screen position, (b) the static heart for prefers-reduced-motion and the no-WebGL fallback, (c) proportion/colour reference for the procedural model and shaders.",
+      "notes": "Anatomy checked: SVC (blue) right, aorta arch with 3 branch stubs, pulmonary trunk/arteries blue, left pulmonary veins red stubs, RA+auricle, LAD in anterior interventricular groove, RCA, apex down-left. Keyed from flat studio grey; decontaminated edges; reads well on Porcelain and Midnight.",
+      "mobileBytes": 51584
+    },
+    {
+      "id": "heart-ref-front",
+      "role": "reference",
+      "path": "/assets/heart/heart-front.webp",
+      "mobilePath": "/assets/heart/heart-front@mobile.webp",
+      "width": 778,
+      "height": 1179,
+      "bytes": 54526,
+      "critical": false,
+      "usage": "Anterior view reference for modelling and the Explorer 'reset view' framing. Optional still for the accessible non-3D alternative.",
+      "notes": "Cropped from a 3-view turnaround generated with the three-quarter image as reference; consistent anatomy and palette. Lower resolution (~780x1180).",
+      "mobileBytes": 25446
+    },
+    {
+      "id": "heart-ref-side",
+      "role": "reference",
+      "path": "/assets/heart/heart-side.webp",
+      "mobilePath": "/assets/heart/heart-side@mobile.webp",
+      "width": 757,
+      "height": 1172,
+      "bytes": 53612,
+      "critical": false,
+      "usage": "Left-lateral reference: LV, left auricle, left pulmonary veins, circumflex groove, aortic arch profile.",
+      "notes": "Same turnaround. Small edge irregularity at the auricle's left rim (not visible at UI sizes).",
+      "mobileBytes": 25240
+    },
+    {
+      "id": "heart-ref-rear",
+      "role": "reference",
+      "path": "/assets/heart/heart-rear.webp",
+      "mobilePath": "/assets/heart/heart-rear@mobile.webp",
+      "width": 785,
+      "height": 1179,
+      "bytes": 48892,
+      "critical": false,
+      "usage": "Posterior reference: LA with pulmonary vein stubs, coronary sinus, right pulmonary artery passing behind the aorta, SVC/IVC on the patient's right.",
+      "notes": "Same turnaround. IVC opening is stylised (shown as a transected stub); treat as approximate.",
+      "mobileBytes": 23026
+    },
+    {
+      "id": "heart-ref-cutaway",
+      "role": "reference",
+      "path": "/assets/heart/heart-cutaway.webp",
+      "mobilePath": "/assets/heart/heart-cutaway@mobile.webp",
+      "width": 1277,
+      "height": 1788,
+      "bytes": 135574,
+      "critical": false,
+      "usage": "Interior reference: four chambers, septum, tricuspid/mitral leaflets with chordae and papillary muscles, aortic/pulmonary cusps, blue (SVC/IVC->RA->RV->pulmonary trunk) and red (pulmonary veins->LA->LV->aorta) particle streams. Guides internal geometry, valve placement and flow-path splines. Usable as the reduced-motion still for Chambers/Valves/Circulation.",
+      "notes": "Doubles as the section-5 blood-flow reference (no separate flow image generated: credits exhausted). Translucent glass shell is semi-transparent in the alpha; looks best on light/teal surfaces, slightly milky on Midnight. Small particle tails remain at vessel ends by design.",
+      "mobileBytes": 66954
+    },
+    {
+      "id": "ambient-background",
+      "role": "background",
+      "path": "/assets/background/ambient-porcelain.webp",
+      "mobilePath": "/assets/background/ambient-porcelain@mobile.webp",
+      "width": 2560,
+      "height": 1429,
+      "bytes": 16102,
+      "critical": true,
+      "usage": "Fixed full-viewport ambient layer (object-fit: cover) beneath the procedural ECG canvas: Porcelain base, faint mint glow upper-right (behind the heart), faint teal at far lower-left, aqua edge light on the right. Darken with an overlay for explorer mode rather than swapping images.",
+      "notes": "Generated without ECG lines on purpose (the ECG is procedural). Toned 30-75% toward Porcelain so Midnight/Slate text keeps contrast; grain blurred out and re-dithered to avoid WebP banding. Lower-left is the darkest area: keep the disclaimer contrast-checked there or nudge the overlay.",
+      "mobileBytes": 2876
+    },
+    {
+      "id": "material-board",
+      "role": "reference",
+      "path": "/assets/materials/material-board.webp",
+      "mobilePath": "/assets/materials/material-board@mobile.webp",
+      "width": 2048,
+      "height": 1143,
+      "bytes": 30584,
+      "critical": false,
+      "usage": "Shader/material reference board (2 rows x 4): soft tissue, translucent tissue, oxygenated blood, deoxygenated blood / artery wall, vein wall, illuminated vascular paths, educational plaque.",
+      "notes": "Consistent with the heart palette. No text baked in; order documented in NOTES.md.",
+      "mobileBytes": 10932
+    },
+    {
+      "id": "matcap-tissue-soft",
+      "role": "texture",
+      "path": "/assets/materials/matcap-tissue-soft.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 6420,
+      "critical": false,
+      "usage": "Myocardium base look (MeshMatcapMaterial or as a lighting reference for the custom tissue shader). 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-tissue-translucent",
+      "role": "texture",
+      "path": "/assets/materials/matcap-tissue-translucent.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 5014,
+      "critical": false,
+      "usage": "Translucent exterior when zooming into internal chambers; combine with shader opacity/fresnel. 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-blood-oxygenated",
+      "role": "texture",
+      "path": "/assets/materials/matcap-blood-oxygenated.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 5602,
+      "critical": false,
+      "usage": "Oxygenated blood particles / left-heart flow paths. 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-blood-deoxygenated",
+      "role": "texture",
+      "path": "/assets/materials/matcap-blood-deoxygenated.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 4788,
+      "critical": false,
+      "usage": "Deoxygenated blood particles / right-heart flow paths. 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-artery-wall",
+      "role": "texture",
+      "path": "/assets/materials/matcap-artery-wall.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 5086,
+      "critical": false,
+      "usage": "Aorta and coronary artery tubes. 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-vein-wall",
+      "role": "texture",
+      "path": "/assets/materials/matcap-vein-wall.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 2922,
+      "critical": false,
+      "usage": "Vena cavae, coronary veins (translucent, pair with opacity). 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-vascular-glow",
+      "role": "texture",
+      "path": "/assets/materials/matcap-vascular-glow.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 8542,
+      "critical": false,
+      "usage": "Highlighted coronary/illuminated path state; also the conduction-pathway highlight. 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "matcap-plaque",
+      "role": "texture",
+      "path": "/assets/materials/matcap-plaque.webp",
+      "mobilePath": null,
+      "width": 512,
+      "height": 512,
+      "bytes": 4644,
+      "critical": false,
+      "usage": "Educational coronary-narrowing demo plaque lining (always labelled as an educational example). 512px matcap; sample in view space.",
+      "notes": "Matcap lighting is view-relative, not a baked shadow on the model. Translucent swatches include some board grey inside the sphere; drive real transparency from the shader."
+    },
+    {
+      "id": "heart-outline-svg",
+      "role": "ui",
+      "path": "/assets/ui/heart-outline.svg",
+      "mobilePath": null,
+      "width": null,
+      "height": null,
+      "bytes": 1918,
+      "critical": true,
+      "usage": "Original anatomical heart silhouette (traced from our three-quarter reference, not a valentine shape) as a single stroke path, viewBox 0 0 1000 1000, stroke=currentColor. Use for the loader's line-drawn heart (stroke-dashoffset), and scaled down for the nav icon. ui/heart-outline.json has the same polygon points for canvas drawing.",
+      "notes": "149 points, ~2 KB. Silhouette only; internal groove lines should be drawn in code if wanted."
+    }
+  ],
+  "glb": {
+    "available": false,
+    "path": null,
+    "meshNames": [],
+    "coordinateSystem": "CONTRACT \u00a72",
+    "notes": "Not generated. The Higgsfield account is on the free plan with 10 credits; Meshy multi-image-to-3D costs 20 credits (preflighted), and all 10 were used on the stills above. The frontend should build the procedural anatomical heart (separable chambers, valves, vessels, flow paths) as planned. If credits are added, the best input is the front/side/rear turnaround (multi_image_to_3d), which would still produce a single fused exterior mesh, usable only as an optional shell."
+  },
+  "notGenerated": [
+    {
+      "spec": "6. Diagnostic focus reference",
+      "reason": "Out of credits; the marker/annotation/panel is UI the frontend builds in code anyway."
+    },
+    {
+      "spec": "8. Optional anatomical sequences",
+      "reason": "Out of credits; the front/side/rear/cutaway stills cover contraction geometry and chambers."
+    },
+    {
+      "spec": "5. Separate blood-flow reference",
+      "reason": "Covered by the cutaway's blue/red particle streams."
+    }
+  ],
+  "totalBytes": 686254
+}

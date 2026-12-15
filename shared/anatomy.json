@@ -1,0 +1,1055 @@
+{
+  "version": "1",
+  "disclaimer": "Educational anatomy. These descriptions explain how a typical heart works; they do not describe or locate anything in your own heart.",
+  "structures": [
+    {
+      "id": "right_atrium",
+      "name": "Right atrium",
+      "category": "chambers",
+      "summary": "The upper right chamber that collects oxygen-poor blood returning from the body.",
+      "normalFunction": "Blood that has delivered its oxygen to the body flows back through the superior and inferior vena cava into the right atrium. When the atrium contracts, it pushes that blood through the tricuspid valve into the right ventricle. The heart's natural pacemaker, the sinoatrial node, sits in its wall.",
+      "relatedConditions": [
+        {
+          "name": "Atrial fibrillation",
+          "explanation": "Disorganized electrical signals make the atria quiver instead of contracting in a coordinated way.",
+          "whyItMatters": "Blood can pool in the atria, which raises the chance of clots and stroke. It is diagnosed with an ECG, not by symptoms alone."
+        }
+      ],
+      "reasonableNextSteps": [
+        "If you notice an irregular or racing pulse, write down when it happens and how long it lasts to share with a clinician.",
+        "Ask about an ECG if you have frequent palpitations."
+      ],
+      "seekCareWhen": [
+        "Palpitations come with chest pain, fainting, or severe shortness of breath — call emergency services.",
+        "An irregular heartbeat keeps coming back or lasts more than a few minutes."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Heart Anatomy",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/anatomy"
+        },
+        {
+          "title": "Atrial Fibrillation",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/atrial-fibrillation"
+        }
+      ]
+    },
+    {
+      "id": "left_atrium",
+      "name": "Left atrium",
+      "category": "chambers",
+      "summary": "The upper left chamber that receives freshly oxygenated blood from the lungs.",
+      "normalFunction": "Oxygen-rich blood returns from the lungs through the pulmonary veins into the left atrium. The atrium then pushes it through the mitral valve into the left ventricle, topping up the ventricle just before it contracts.",
+      "relatedConditions": [
+        {
+          "name": "Atrial fibrillation",
+          "explanation": "The left atrium is a common place for the disorganized electrical activity of atrial fibrillation to start, often near where the pulmonary veins join it.",
+          "whyItMatters": "When the atrium does not squeeze well, clots can form in a small pouch of the left atrium and travel to the brain."
+        },
+        {
+          "name": "Long-standing high blood pressure",
+          "explanation": "Years of elevated pressure can stiffen the left ventricle, which in turn makes the left atrium work harder and enlarge.",
+          "whyItMatters": "An enlarged left atrium is linked with atrial fibrillation. Only imaging such as an echocardiogram can show its size."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Keep blood pressure in the range your clinician recommends.",
+        "Know your pulse: check whether it feels regular when you are at rest."
+      ],
+      "seekCareWhen": [
+        "Sudden weakness, face drooping, or trouble speaking — these can be stroke signs; call emergency services immediately.",
+        "You notice a persistently irregular pulse.",
+        "Palpitations with chest pain, fainting, or severe breathlessness — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Heart Anatomy",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/anatomy"
+        },
+        {
+          "title": "Atrial Fibrillation",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/atrialfibrillation.html"
+        },
+        {
+          "title": "Heart palpitations",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/ency/article/003081.htm"
+        }
+      ]
+    },
+    {
+      "id": "right_ventricle",
+      "name": "Right ventricle",
+      "category": "chambers",
+      "summary": "The lower right chamber that pumps oxygen-poor blood to the lungs.",
+      "normalFunction": "The right ventricle receives blood from the right atrium and pumps it through the pulmonary valve into the pulmonary artery and on to the lungs, where the blood picks up oxygen. Because the lungs are close and low-pressure, its wall is thinner than the left ventricle's.",
+      "relatedConditions": [
+        {
+          "name": "Pulmonary hypertension",
+          "explanation": "High pressure in the arteries of the lungs forces the right ventricle to push harder.",
+          "whyItMatters": "Over time the right ventricle can enlarge and weaken, which can lead to right-sided heart failure. It is diagnosed with specialized testing."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Mention unexplained breathlessness on exertion or ankle swelling to a clinician."
+      ],
+      "seekCareWhen": [
+        "Severe shortness of breath, chest pain, or fainting — call emergency services.",
+        "New swelling in the legs or abdomen with breathlessness."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Heart Anatomy",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/anatomy"
+        },
+        {
+          "title": "Pulmonary Hypertension",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+        }
+      ]
+    },
+    {
+      "id": "left_ventricle",
+      "name": "Left ventricle",
+      "category": "chambers",
+      "summary": "The lower left chamber and the heart's main pump, sending oxygen-rich blood to the whole body.",
+      "normalFunction": "The left ventricle fills with oxygen-rich blood from the left atrium, then contracts forcefully to push it through the aortic valve into the aorta. It has the thickest muscular wall of the four chambers because it pumps against the pressure of the entire body's circulation.",
+      "relatedConditions": [
+        {
+          "name": "Heart failure",
+          "explanation": "The ventricle either does not pump strongly enough or becomes too stiff to fill properly.",
+          "whyItMatters": "The body may not get the blood it needs, and fluid can build up in the lungs and legs. Heart failure is diagnosed by a clinician using examination, blood tests, and imaging."
+        },
+        {
+          "name": "Left ventricular hypertrophy",
+          "explanation": "The muscle wall thickens, most often after years of high blood pressure.",
+          "whyItMatters": "A thickened wall can become stiff and is linked with heart failure and rhythm problems. It can only be identified with an ECG or imaging."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Know your blood pressure; it is the most common reason the left ventricle has to work harder.",
+        "Ask your clinician whether your risk factors warrant further testing."
+      ],
+      "seekCareWhen": [
+        "Chest pain, severe breathlessness, or fainting — call emergency services.",
+        "Breathlessness when lying flat, rapid weight gain from fluid, or new leg swelling.",
+        "A blood pressure reading of 180/120 or higher — repeat it; if it stays that high, or comes with chest pain, breathlessness, or vision or speech changes, call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Heart Anatomy",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/anatomy"
+        },
+        {
+          "title": "Heart Failure",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-failure"
+        },
+        {
+          "title": "High Blood Pressure",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+        }
+      ]
+    },
+    {
+      "id": "aorta",
+      "name": "Aorta",
+      "category": "vessels",
+      "summary": "The body's largest artery, carrying oxygen-rich blood from the left ventricle to the rest of the body.",
+      "normalFunction": "The aorta rises from the left ventricle, arches over the heart, and runs down through the chest and abdomen, branching to supply the brain, arms, organs, and legs. The coronary arteries branch off its very first section, just above the aortic valve.",
+      "relatedConditions": [
+        {
+          "name": "Aortic aneurysm",
+          "explanation": "A weakened section of the aortic wall bulges outward.",
+          "whyItMatters": "Large aneurysms can tear or burst, which is a medical emergency. Smoking and high blood pressure are major risk factors. Aneurysms are found with imaging."
+        },
+        {
+          "name": "Atherosclerosis",
+          "explanation": "Fatty plaque can build up in the aortic wall, as it can in other arteries.",
+          "whyItMatters": "It is a sign of the same process that affects the coronary and brain arteries."
+        }
+      ],
+      "reasonableNextSteps": [
+        "If you have ever smoked, ask whether aortic screening is recommended for you.",
+        "Keep blood pressure controlled."
+      ],
+      "seekCareWhen": [
+        "Sudden, severe, tearing pain in the chest, back, or abdomen — call emergency services immediately.",
+        "Blood pressure that stays above your target despite treatment — tell your clinician."
+      ],
+      "sources": [
+        {
+          "title": "Aortic Aneurysm",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/aortic-aneurysm"
+        },
+        {
+          "title": "How the Heart Works: Blood Flow",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+        },
+        {
+          "title": "High Blood Pressure",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+        }
+      ]
+    },
+    {
+      "id": "pulmonary_trunk",
+      "name": "Pulmonary trunk",
+      "category": "vessels",
+      "summary": "The large artery that carries oxygen-poor blood from the right ventricle toward the lungs.",
+      "normalFunction": "Blood leaves the right ventricle through the pulmonary valve into the pulmonary trunk, which splits into the left and right pulmonary arteries — one for each lung. It is the only artery in the adult body that carries oxygen-poor blood.",
+      "relatedConditions": [
+        {
+          "name": "Pulmonary hypertension",
+          "explanation": "Pressure in the pulmonary arteries is higher than normal.",
+          "whyItMatters": "The right ventricle has to work harder, and over time may weaken."
+        },
+        {
+          "name": "Pulmonary embolism",
+          "explanation": "A blood clot, usually from a leg vein, travels to the lungs' arteries and blocks blood flow.",
+          "whyItMatters": "It can be life-threatening and needs emergency treatment."
+        }
+      ],
+      "reasonableNextSteps": [
+        "On long journeys or after surgery, move your legs regularly and follow clot-prevention advice you are given."
+      ],
+      "seekCareWhen": [
+        "Sudden shortness of breath, sharp chest pain on breathing, or coughing up blood — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Blood Flow",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+        },
+        {
+          "title": "Venous Thromboembolism",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+        }
+      ]
+    },
+    {
+      "id": "pulmonary_veins",
+      "name": "Pulmonary veins",
+      "category": "vessels",
+      "summary": "Usually four veins that return oxygen-rich blood from the lungs to the left atrium.",
+      "normalFunction": "After blood picks up oxygen in the lungs, the pulmonary veins carry it back to the left atrium. They are the only veins in the adult body that carry oxygen-rich blood.",
+      "relatedConditions": [
+        {
+          "name": "Atrial fibrillation triggers",
+          "explanation": "Extra electrical signals that start atrial fibrillation often come from muscle tissue where the pulmonary veins enter the left atrium.",
+          "whyItMatters": "This is why some atrial fibrillation treatments target this area. Treatment decisions are made by heart rhythm specialists."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Discuss any recurring palpitations with a clinician."
+      ],
+      "seekCareWhen": [
+        "Palpitations with chest pain, fainting, or severe breathlessness — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Blood Flow",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+        },
+        {
+          "title": "Atrial Fibrillation",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/atrialfibrillation.html"
+        }
+      ]
+    },
+    {
+      "id": "superior_vena_cava",
+      "name": "Superior vena cava",
+      "category": "vessels",
+      "summary": "The large vein returning oxygen-poor blood from the head, neck, and arms to the right atrium.",
+      "normalFunction": "Veins from the upper body join to form the superior vena cava, which empties into the top of the right atrium.",
+      "relatedConditions": [
+        {
+          "name": "Superior vena cava obstruction",
+          "explanation": "Rarely, the vein can be compressed or blocked, often by a mass in the chest or a clot around a medical device.",
+          "whyItMatters": "It causes swelling of the face, neck, and arms and needs medical evaluation."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Report unexplained swelling of the face or arms to a clinician."
+      ],
+      "seekCareWhen": [
+        "Rapid swelling of the face or neck with breathing difficulty — seek emergency care."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Blood Flow",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+        }
+      ]
+    },
+    {
+      "id": "inferior_vena_cava",
+      "name": "Inferior vena cava",
+      "category": "vessels",
+      "summary": "The large vein returning oxygen-poor blood from the lower body to the right atrium.",
+      "normalFunction": "Veins from the legs, abdomen, and pelvis drain into the inferior vena cava, which carries the blood up through the abdomen into the bottom of the right atrium.",
+      "relatedConditions": [
+        {
+          "name": "Deep vein thrombosis",
+          "explanation": "Clots can form in the deep veins of the legs that drain toward the inferior vena cava.",
+          "whyItMatters": "A clot that breaks loose can travel through the right heart to the lungs (pulmonary embolism)."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Stay active and follow clot-prevention advice during long trips or after surgery."
+      ],
+      "seekCareWhen": [
+        "One leg becomes painful, swollen, and warm — contact a clinician promptly.",
+        "Sudden breathlessness or chest pain — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Works: Blood Flow",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+        },
+        {
+          "title": "Venous Thromboembolism",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+        }
+      ]
+    },
+    {
+      "id": "coronary_rca",
+      "name": "Right coronary artery",
+      "category": "coronary",
+      "summary": "The artery that runs in the groove on the right side of the heart, supplying the right ventricle and, in most people, the bottom of the heart and key electrical tissue.",
+      "normalFunction": "The right coronary artery branches from the aorta just above the aortic valve. In most people it supplies the right atrium and ventricle, the underside of the left ventricle, and the arteries feeding the sinoatrial and atrioventricular nodes.",
+      "relatedConditions": [
+        {
+          "name": "Coronary artery disease",
+          "explanation": "Plaque made of cholesterol, fat, and other substances builds up inside the artery wall and can narrow it.",
+          "whyItMatters": "Reduced blood flow can cause chest discomfort (angina), and a sudden blockage causes a heart attack. Where narrowing exists can only be shown by tests such as a CT angiogram or catheter angiography — not by a risk questionnaire."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Know your cholesterol, blood pressure, and blood sugar numbers.",
+        "Not smoking is one of the most effective ways to protect your coronary arteries."
+      ],
+      "seekCareWhen": [
+        "Chest pressure, tightness, or pain, especially with sweating, nausea, or breathlessness — call emergency services.",
+        "Chest discomfort that reliably appears with exertion and eases with rest — book a clinician visit soon."
+      ],
+      "sources": [
+        {
+          "title": "Coronary Heart Disease",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease"
+        },
+        {
+          "title": "Atherosclerosis",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/atherosclerosis"
+        },
+        {
+          "title": "Coronary Heart Disease: Causes and Risk Factors",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+        }
+      ]
+    },
+    {
+      "id": "coronary_lad",
+      "name": "Left anterior descending artery",
+      "category": "coronary",
+      "summary": "A major branch of the left coronary artery running down the front of the heart, supplying much of the left ventricle.",
+      "normalFunction": "The left main coronary artery splits into the left anterior descending (LAD) and circumflex arteries. The LAD runs toward the apex along the front of the heart and feeds the front wall of the left ventricle and most of the wall between the ventricles.",
+      "relatedConditions": [
+        {
+          "name": "Coronary artery disease",
+          "explanation": "Atherosclerotic plaque can narrow the LAD, as it can any coronary artery.",
+          "whyItMatters": "Because the LAD supplies a large area of heart muscle, blockages here can be serious. Only imaging or angiography can show whether this specific artery is affected."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Ask your clinician about your 10-year cardiovascular risk and whether cholesterol-lowering treatment is appropriate.",
+        "Regular physical activity and not smoking lower coronary risk."
+      ],
+      "seekCareWhen": [
+        "Chest pain or pressure lasting more than a few minutes, or that goes away and comes back — call emergency services.",
+        "Chest discomfort that reliably appears with exertion and eases with rest — book a clinician visit soon."
+      ],
+      "sources": [
+        {
+          "title": "Coronary Heart Disease",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease"
+        },
+        {
+          "title": "Warning Signs of a Heart Attack",
+          "publisher": "American Heart Association",
+          "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+        },
+        {
+          "title": "Coronary Heart Disease: Causes and Risk Factors",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+        }
+      ]
+    },
+    {
+      "id": "coronary_lcx",
+      "name": "Left circumflex artery",
+      "category": "coronary",
+      "summary": "A branch of the left coronary artery that wraps around the left side of the heart.",
+      "normalFunction": "The circumflex artery curves around the left side of the heart in the groove between the left atrium and left ventricle, supplying the side and back walls of the left ventricle and the left atrium.",
+      "relatedConditions": [
+        {
+          "name": "Coronary artery disease",
+          "explanation": "Plaque can narrow the circumflex artery and reduce blood flow to the side wall of the heart.",
+          "whyItMatters": "Narrowing may cause angina or, if sudden, a heart attack. Its presence and location need diagnostic testing."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Work with a clinician on cholesterol, blood pressure, diabetes, and smoking — the main modifiable drivers of plaque."
+      ],
+      "seekCareWhen": [
+        "Chest discomfort with breathlessness, sweating, nausea, or light-headedness — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "Coronary Heart Disease",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease"
+        },
+        {
+          "title": "Atherosclerosis",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/atherosclerosis"
+        }
+      ]
+    },
+    {
+      "id": "tricuspid_valve",
+      "name": "Tricuspid valve",
+      "category": "valves",
+      "summary": "The three-leaflet valve between the right atrium and right ventricle.",
+      "normalFunction": "It opens to let blood flow from the right atrium into the right ventricle, then snaps shut when the ventricle contracts so blood goes forward to the lungs instead of back into the atrium.",
+      "relatedConditions": [
+        {
+          "name": "Tricuspid regurgitation",
+          "explanation": "The valve does not close tightly, so some blood leaks backward.",
+          "whyItMatters": "Mild leaks are common and often harmless; severe leaks can cause swelling and fatigue. Valve problems are diagnosed with an echocardiogram."
+        }
+      ],
+      "reasonableNextSteps": [
+        "If a clinician has heard a heart murmur, ask whether an echocardiogram is recommended."
+      ],
+      "seekCareWhen": [
+        "New breathlessness, swelling, or fainting."
+      ],
+      "sources": [
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-valve-diseases"
+        }
+      ]
+    },
+    {
+      "id": "pulmonary_valve",
+      "name": "Pulmonary valve",
+      "category": "valves",
+      "summary": "The valve between the right ventricle and the pulmonary artery.",
+      "normalFunction": "It opens when the right ventricle contracts so blood can flow to the lungs, and closes as the ventricle relaxes to stop blood flowing back.",
+      "relatedConditions": [
+        {
+          "name": "Pulmonary valve stenosis",
+          "explanation": "The valve is narrowed, most often from birth.",
+          "whyItMatters": "The right ventricle must push harder. It is usually found by a heart murmur and confirmed with imaging."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Share any known congenital heart condition with every clinician you see."
+      ],
+      "seekCareWhen": [
+        "Fainting, chest pain, or severe breathlessness — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-valve-diseases"
+        }
+      ]
+    },
+    {
+      "id": "mitral_valve",
+      "name": "Mitral valve",
+      "category": "valves",
+      "summary": "The two-leaflet valve between the left atrium and left ventricle.",
+      "normalFunction": "It opens to let oxygen-rich blood fill the left ventricle, then closes tightly when the ventricle contracts so blood goes out through the aorta rather than back toward the lungs. Thin cords anchor its leaflets to the ventricle wall.",
+      "relatedConditions": [
+        {
+          "name": "Mitral regurgitation",
+          "explanation": "The valve leaks, letting blood flow backward into the left atrium.",
+          "whyItMatters": "Significant leaks can enlarge the heart and cause breathlessness and atrial fibrillation."
+        },
+        {
+          "name": "Mitral stenosis",
+          "explanation": "The valve opening narrows, most often after rheumatic fever.",
+          "whyItMatters": "It restricts filling of the left ventricle and raises pressure in the lungs."
+        }
+      ],
+      "reasonableNextSteps": [
+        "If you have been told you have a murmur, ask whether it needs follow-up imaging."
+      ],
+      "seekCareWhen": [
+        "Breathlessness that is getting worse, especially lying flat.",
+        "Fainting or chest pain — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-valve-diseases"
+        },
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/heartvalvediseases.html"
+        }
+      ]
+    },
+    {
+      "id": "aortic_valve",
+      "name": "Aortic valve",
+      "category": "valves",
+      "summary": "The valve between the left ventricle and the aorta.",
+      "normalFunction": "It opens as the left ventricle contracts to let blood out into the aorta, then closes to stop blood from sliding back into the ventricle while it refills. The coronary arteries begin just above it.",
+      "relatedConditions": [
+        {
+          "name": "Aortic stenosis",
+          "explanation": "The valve leaflets stiffen and the opening narrows, most often with age-related calcium buildup.",
+          "whyItMatters": "The left ventricle must work harder; severe stenosis can cause chest pain, fainting, and breathlessness and usually needs a valve procedure. It is diagnosed with an echocardiogram."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Regular check-ups let a clinician listen for murmurs that may need imaging."
+      ],
+      "seekCareWhen": [
+        "Chest pain, fainting, or breathlessness on exertion — seek prompt medical evaluation; call emergency services if severe."
+      ],
+      "sources": [
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-valve-diseases"
+        },
+        {
+          "title": "Heart Valve Diseases",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/heartvalvediseases.html"
+        }
+      ]
+    },
+    {
+      "id": "sa_node",
+      "name": "Sinoatrial (SA) node",
+      "category": "conduction",
+      "summary": "A small cluster of cells in the right atrium that acts as the heart's natural pacemaker.",
+      "normalFunction": "The SA node fires an electrical signal roughly 60–100 times a minute at rest. The signal spreads across both atria, making them contract and producing the P wave on an ECG.",
+      "relatedConditions": [
+        {
+          "name": "Sinus node dysfunction",
+          "explanation": "The SA node fires too slowly, pauses, or alternates between slow and fast rates.",
+          "whyItMatters": "It can cause fatigue, dizziness, or fainting. Some people need a pacemaker. It is diagnosed with ECG monitoring."
+        }
+      ],
+      "reasonableNextSteps": [
+        "A resting heart rate measured with a validated device can be shared with your clinician; an unusually low or high reading on its own is not a diagnosis."
+      ],
+      "seekCareWhen": [
+        "Fainting, or a very slow pulse with dizziness or confusion — seek urgent care.",
+        "Palpitations together with chest pain, fainting, or severe breathlessness — call emergency services.",
+        "Palpitations that are frequent, last longer, or come with dizziness — see a clinician."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Beats",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+        },
+        {
+          "title": "Arrhythmias",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/arrhythmias"
+        },
+        {
+          "title": "Heart palpitations",
+          "publisher": "MedlinePlus",
+          "url": "https://medlineplus.gov/ency/article/003081.htm"
+        }
+      ]
+    },
+    {
+      "id": "av_node",
+      "name": "Atrioventricular (AV) node",
+      "category": "conduction",
+      "summary": "The electrical gateway between the atria and ventricles.",
+      "normalFunction": "The AV node briefly delays the signal coming from the atria. That pause gives the atria time to finish emptying into the ventricles before the ventricles contract. On an ECG it appears as the flat segment between the P wave and the QRS complex.",
+      "relatedConditions": [
+        {
+          "name": "Heart block",
+          "explanation": "Signals are slowed or blocked as they pass from the atria to the ventricles.",
+          "whyItMatters": "Severe heart block can cause a very slow heartbeat and fainting, and may need a pacemaker. It is diagnosed on an ECG."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Bring a list of all your medications to appointments; some medicines slow conduction through the AV node."
+      ],
+      "seekCareWhen": [
+        "Fainting or near-fainting, especially with a slow pulse — seek urgent care."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Beats",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+        },
+        {
+          "title": "Conduction Disorders",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/conduction-disorders"
+        }
+      ]
+    },
+    {
+      "id": "his_purkinje",
+      "name": "His bundle and Purkinje fibers",
+      "category": "conduction",
+      "summary": "The fast wiring that spreads the electrical signal through both ventricles.",
+      "normalFunction": "From the AV node the signal travels down the bundle of His, splits into right and left bundle branches along the wall between the ventricles, and spreads through Purkinje fibers. This makes the ventricles contract from the apex upward, pushing blood toward the valves. On an ECG it produces the QRS complex.",
+      "relatedConditions": [
+        {
+          "name": "Bundle branch block",
+          "explanation": "A delay in one of the bundle branches makes one ventricle activate slightly later than the other.",
+          "whyItMatters": "It is seen on an ECG; sometimes harmless, sometimes a sign of underlying heart disease that warrants evaluation."
+        }
+      ],
+      "reasonableNextSteps": [
+        "If you have been told you have a bundle branch block, ask whether any follow-up testing is needed."
+      ],
+      "seekCareWhen": [
+        "Fainting, chest pain, or a racing heartbeat with light-headedness — call emergency services."
+      ],
+      "sources": [
+        {
+          "title": "How the Heart Beats",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+        }
+      ]
+    },
+    {
+      "id": "myocardium",
+      "name": "Heart muscle (myocardium)",
+      "category": "chambers",
+      "summary": "The muscular wall of the heart that contracts with every beat.",
+      "normalFunction": "Myocardium is specialized muscle that contracts in response to electrical signals and never rests for long. It depends on a constant oxygen supply delivered by the coronary arteries.",
+      "relatedConditions": [
+        {
+          "name": "Heart attack (myocardial infarction)",
+          "explanation": "When a coronary artery is suddenly blocked, the muscle it supplies starts to be damaged within minutes.",
+          "whyItMatters": "Fast treatment restores blood flow and saves heart muscle. Heart attacks are diagnosed with an ECG and blood tests in an emergency setting."
+        },
+        {
+          "name": "Cardiomyopathy",
+          "explanation": "Diseases of the heart muscle that make it thick, stretched, or stiff.",
+          "whyItMatters": "They can lead to heart failure and rhythm problems. Diagnosis needs imaging."
+        }
+      ],
+      "reasonableNextSteps": [
+        "Learn the warning signs of a heart attack and that they can differ between people.",
+        "Manage blood pressure, cholesterol, blood sugar, and smoking with your clinician."
+      ],
+      "seekCareWhen": [
+        "Chest discomfort, discomfort in the arms, back, neck, jaw, or stomach, shortness of breath, cold sweat, nausea, or light-headedness — call emergency services immediately."
+      ],
+      "sources": [
+        {
+          "title": "Heart Attack",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/heart-attack"
+        },
+        {
+          "title": "Cardiomyopathy",
+          "publisher": "NHLBI",
+          "url": "https://www.nhlbi.nih.gov/health/cardiomyopathy"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "chambers",
+      "title": "Chambers",
+      "description": "Four chambers work as two pumps side by side. The right side sends oxygen-poor blood to the lungs; the left side sends oxygen-rich blood to the body. The upper atria fill the lower ventricles, which do the heavy pumping.",
+      "structureIds": [
+        "right_atrium",
+        "left_atrium",
+        "right_ventricle",
+        "left_ventricle",
+        "myocardium"
+      ]
+    },
+    {
+      "id": "valves",
+      "title": "Valves",
+      "description": "Four one-way valves keep blood moving forward. The tricuspid and mitral valves sit between atria and ventricles; the pulmonary and aortic valves guard the exits. Their closing produces the familiar heart sounds.",
+      "structureIds": [
+        "tricuspid_valve",
+        "pulmonary_valve",
+        "mitral_valve",
+        "aortic_valve"
+      ]
+    },
+    {
+      "id": "coronary",
+      "title": "Coronary arteries",
+      "description": "The heart feeds itself through coronary arteries that branch from the aorta and run across its surface. When plaque narrows them, the heart muscle can be short of oxygen, especially during exertion.",
+      "structureIds": [
+        "coronary_rca",
+        "coronary_lad",
+        "coronary_lcx"
+      ]
+    },
+    {
+      "id": "vessels",
+      "title": "Major vessels",
+      "description": "Large veins bring blood back to the heart and large arteries carry it away: the vena cavae and pulmonary veins in, the pulmonary trunk and aorta out.",
+      "structureIds": [
+        "aorta",
+        "pulmonary_trunk",
+        "pulmonary_veins",
+        "superior_vena_cava",
+        "inferior_vena_cava"
+      ]
+    },
+    {
+      "id": "circulation",
+      "title": "Blood circulation",
+      "description": "Oxygen-poor blood (blue) returns from the body to the right heart and is pumped to the lungs. Oxygen-rich blood (red) returns to the left heart and is pumped out to the body. Both sides beat together.",
+      "structureIds": [
+        "superior_vena_cava",
+        "inferior_vena_cava",
+        "right_atrium",
+        "tricuspid_valve",
+        "right_ventricle",
+        "pulmonary_valve",
+        "pulmonary_trunk",
+        "pulmonary_veins",
+        "left_atrium",
+        "mitral_valve",
+        "left_ventricle",
+        "aortic_valve",
+        "aorta"
+      ]
+    },
+    {
+      "id": "conduction",
+      "title": "Electrical conduction",
+      "description": "Each beat starts as an electrical signal in the SA node, spreads across the atria, pauses at the AV node, then races through the His–Purkinje system so the ventricles contract from the bottom up. An ECG traces this sequence as the P wave, QRS complex, and T wave.",
+      "structureIds": [
+        "sa_node",
+        "av_node",
+        "his_purkinje"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "normal_rhythm",
+      "title": "Normal rhythm (illustrative)",
+      "label": "Illustrative animation, not your heart's recording",
+      "description": "A steady, regular rhythm at about 68 beats per minute. Each beat shows a P wave (atria), a QRS complex (ventricles), and a T wave (ventricles recovering).",
+      "bpm": 68
+    },
+    {
+      "id": "fast_rate_demo",
+      "title": "Faster heart rate (illustrative)",
+      "label": "Educational demonstration",
+      "description": "The same regular rhythm at about 115 beats per minute, as might happen during exercise or stress. Beats come closer together and the time for the heart to refill gets shorter. A resting rate above 100 is called tachycardia and is worth discussing with a clinician.",
+      "bpm": 115
+    },
+    {
+      "id": "slow_rate_demo",
+      "title": "Slower heart rate (illustrative)",
+      "label": "Educational demonstration",
+      "description": "A regular rhythm at about 48 beats per minute. Well-trained athletes and people during sleep can have slow rates; in others a slow rate with dizziness or fainting needs evaluation.",
+      "bpm": 48
+    },
+    {
+      "id": "af_rhythm_demo",
+      "title": "Atrial fibrillation pattern (educational)",
+      "label": "Educational demonstration only — not derived from your answers",
+      "description": "In atrial fibrillation the atria quiver instead of contracting, so there are no clear P waves and the ventricles beat at irregular intervals. Only a real ECG can diagnose it.",
+      "bpm": 96
+    },
+    {
+      "id": "coronary_narrowing_demo",
+      "title": "How a narrowed coronary artery affects blood flow",
+      "label": "Educational example, not a detected blockage",
+      "description": "Plaque can build up inside a coronary artery wall and narrow the channel. Less blood can pass, which matters most when the heart needs more oxygen, such as during exertion. This view uses a generic artery segment to explain the idea; a questionnaire cannot show whether or where any of your arteries are narrowed.",
+      "structureId": "coronary_lad"
+    }
+  ],
+  "relatedAreas": {
+    "description": "Documented links between an answer in the assessment and a heart structure that answer commonly affects over time. Used to place 'Areas linked to your answers' markers. These are general associations, never a finding about the person's heart.",
+    "rules": [
+      {
+        "id": "high_blood_pressure",
+        "trigger": "hypertension = yes, or systolic BP ≥ 130 mmHg",
+        "structures": [
+          {
+            "structureId": "left_ventricle",
+            "reason": "High blood pressure makes the left ventricle work harder, and over years its wall can thicken and stiffen."
+          },
+          {
+            "structureId": "aorta",
+            "reason": "High blood pressure puts extra strain on the wall of the aorta, the body's main artery, which can stiffen or weaken it over time."
+          }
+        ],
+        "sources": [
+          {
+            "title": "High Blood Pressure",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+          },
+          {
+            "title": "High Blood Pressure",
+            "publisher": "MedlinePlus",
+            "url": "https://medlineplus.gov/highbloodpressure.html"
+          },
+          {
+            "title": "Heart Failure: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/heart-failure/causes"
+          }
+        ]
+      },
+      {
+        "id": "smoking",
+        "trigger": "smoking = current or former",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Smoking harms the lining of blood vessels and speeds up plaque build-up in the coronary arteries, which supply the heart muscle. Risk falls after quitting."
+          },
+          {
+            "structureId": "coronary_rca",
+            "reason": "Smoking harms the lining of blood vessels and speeds up plaque build-up in the coronary arteries, which supply the heart muscle. Risk falls after quitting."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Smoking and Your Heart",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/heart/smoking"
+          },
+          {
+            "title": "Coronary Heart Disease: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+          }
+        ]
+      },
+      {
+        "id": "high_cholesterol",
+        "trigger": "LDL ≥ 160 mg/dL or total cholesterol ≥ 240 mg/dL",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Extra LDL cholesterol can collect as plaque in the walls of the coronary arteries over many years."
+          },
+          {
+            "structureId": "coronary_rca",
+            "reason": "Extra LDL cholesterol can collect as plaque in the walls of the coronary arteries over many years."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Blood Cholesterol",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol"
+          },
+          {
+            "title": "Coronary Heart Disease: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+          }
+        ]
+      },
+      {
+        "id": "low_hdl",
+        "trigger": "HDL < 40 mg/dL (men) or < 50 mg/dL (women)",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "HDL helps carry cholesterol away from artery walls, so low HDL is linked with more plaque build-up in the coronary arteries."
+          },
+          {
+            "structureId": "coronary_rca",
+            "reason": "HDL helps carry cholesterol away from artery walls, so low HDL is linked with more plaque build-up in the coronary arteries."
+          }
+        ],
+        "sources": [
+          {
+            "title": "HDL: The \"Good\" Cholesterol",
+            "publisher": "MedlinePlus",
+            "url": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+          },
+          {
+            "title": "Coronary Heart Disease: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+          }
+        ]
+      },
+      {
+        "id": "diabetes",
+        "trigger": "diabetes = yes",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Over time, high blood sugar can harm blood vessels, and people with diabetes are more likely to develop coronary artery disease."
+          },
+          {
+            "structureId": "coronary_rca",
+            "reason": "Over time, high blood sugar can harm blood vessels, and people with diabetes are more likely to develop coronary artery disease."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Diabetes, Heart Disease, & Stroke",
+            "publisher": "NIDDK",
+            "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+          },
+          {
+            "title": "Coronary Heart Disease: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+          }
+        ]
+      },
+      {
+        "id": "palpitations",
+        "trigger": "symptom: palpitations",
+        "structures": [
+          {
+            "structureId": "sa_node",
+            "reason": "The sinoatrial node sets the pace of each heartbeat. Palpitations are the feeling of a racing, pounding or fluttering beat; many are harmless, and a clinician can check the rhythm."
+          },
+          {
+            "structureId": "left_atrium",
+            "reason": "Some rhythm changes that are felt as palpitations begin in the upper chambers, including the left atrium. Only an ECG can show the rhythm."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Heart palpitations",
+            "publisher": "MedlinePlus",
+            "url": "https://medlineplus.gov/ency/article/003081.htm"
+          },
+          {
+            "title": "How the Heart Beats",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+          }
+        ]
+      },
+      {
+        "id": "exertional_chest_discomfort",
+        "trigger": "symptom: chest discomfort with exertion",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Chest discomfort that comes with effort and eases with rest can happen when the coronary arteries cannot deliver enough blood during exertion. A clinician should check what is causing it."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Coronary Heart Disease: Symptoms",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/symptoms"
+          }
+        ]
+      },
+      {
+        "id": "family_history",
+        "trigger": "family history of heart disease = yes",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Heart disease in close relatives raises the chance of coronary artery disease, through shared genes and shared habits."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Heart Disease Risk Factors",
+            "publisher": "CDC",
+            "url": "https://www.cdc.gov/heart-disease/risk-factors/index.html"
+          },
+          {
+            "title": "Coronary Heart Disease: Causes and Risk Factors",
+            "publisher": "NHLBI",
+            "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+          }
+        ]
+      },
+      {
+        "id": "coronary_calcium",
+        "trigger": "coronary calcium score > 0 (from the user's CT scan report); per-artery scores limit it to the arteries listed",
+        "structures": [
+          {
+            "structureId": "coronary_lad",
+            "reason": "Your calcium scan reported calcium in the wall of this artery. Calcium is a sign of hardened plaque (atherosclerosis); it does not show how narrow the artery is."
+          },
+          {
+            "structureId": "coronary_lcx",
+            "reason": "Your calcium scan reported calcium in the wall of this artery. Calcium is a sign of hardened plaque (atherosclerosis); it does not show how narrow the artery is."
+          },
+          {
+            "structureId": "coronary_rca",
+            "reason": "Your calcium scan reported calcium in the wall of this artery. Calcium is a sign of hardened plaque (atherosclerosis); it does not show how narrow the artery is."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Heart CT scan (calcium scoring)",
+            "publisher": "MedlinePlus",
+            "url": "https://medlineplus.gov/ency/article/007344.htm"
+          },
+          {
+            "title": "Coronary Artery Calcium Test",
+            "publisher": "American Heart Association",
+            "url": "https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/cac-test"
+          }
+        ]
+      }
+    ]
+  }
+}

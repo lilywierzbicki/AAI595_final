@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Install everything",
+      "type": "shell",
+      "command": "bash ./setup.sh",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Start server (backend)",
+      "type": "shell",
+      "command": "backend/.venv/bin/uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8010 --reload --reload-dir backend",
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "group": "app" }
+    },
+    {
+      "label": "Start website (frontend)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "group": "app" }
+    },
+    {
+      "label": "2. Start the app",
+      "dependsOn": ["Start server (backend)", "Start website (frontend)"],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run backend tests",
+      "type": "shell",
+      "command": "backend/.venv/bin/python -m pytest backend/tests -q",
+      "problemMatcher": []
+    }
+  ]
+}

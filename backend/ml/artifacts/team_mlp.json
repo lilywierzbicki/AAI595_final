@@ -1,0 +1,946 @@
+{
+ "model_id": "team_mlp_uci_experimental",
+ "model_version": "1.0.0",
+ "created": "2026-12-09T02:10:18+00:00",
+ "source_notebook": "aai595_model.ipynb",
+ "architecture": "Linear(17,6) -> ReLU -> Linear(6,1) -> sigmoid",
+ "seed": 67,
+ "numerical": [
+  "age",
+  "trestbps",
+  "chol",
+  "thalch"
+ ],
+ "categorical": [
+  "sex",
+  "cp",
+  "fbs",
+  "restecg",
+  "exang"
+ ],
+ "num_median": [
+  54.0,
+  130.0,
+  224.0,
+  140.0
+ ],
+ "num_mean": [
+  53.42080745341615,
+  132.04658385093168,
+  199.7996894409938,
+  137.61335403726707
+ ],
+ "num_scale": [
+  9.427968269114121,
+  19.09881961510119,
+  110.82015787395315,
+  25.63554661482991
+ ],
+ "cat_most_frequent": [
+  "Male",
+  "asymptomatic",
+  false,
+  "normal",
+  false
+ ],
+ "cat_categories": [
+  [
+   "Female",
+   "Male"
+  ],
+  [
+   "asymptomatic",
+   "atypical angina",
+   "non-anginal",
+   "typical angina"
+  ],
+  [
+   false,
+   true
+  ],
+  [
+   "lv hypertrophy",
+   "normal",
+   "st-t abnormality"
+  ],
+  [
+   false,
+   true
+  ]
+ ],
+ "W1": [
+  [
+   0.14947883784770966,
+   -0.07973336428403854,
+   -0.1134764552116394,
+   -0.13224387168884277,
+   -0.21722397208213806,
+   0.5277281999588013,
+   0.557029128074646,
+   -0.1252465546131134,
+   -0.338706910610199,
+   -0.015376902185380459,
+   0.6503578424453735,
+   -0.032084763050079346,
+   0.1982777863740921,
+   0.4343780279159546,
+   0.07071579247713089,
+   -0.22604447603225708,
+   -0.10069739073514938
+  ],
+  [
+   -0.43830278515815735,
+   -0.09709638357162476,
+   0.38876602053642273,
+   -0.21023017168045044,
+   0.4765566885471344,
+   -0.11153187602758408,
+   -0.12121134251356125,
+   0.13496705889701843,
+   0.1043461412191391,
+   0.3189528286457062,
+   0.13789361715316772,
+   -0.036239176988601685,
+   0.2099214494228363,
+   -0.03244160860776901,
+   0.10638201981782913,
+   0.42782801389694214,
+   0.041921619325876236
+  ],
+  [
+   0.03860447183251381,
+   0.6235605478286743,
+   0.021403973922133446,
+   0.13891933858394623,
+   0.1251319944858551,
+   0.17098847031593323,
+   0.40253883600234985,
+   -0.857361376285553,
+   -0.14339078962802887,
+   -0.35834744572639465,
+   0.3495468497276306,
+   0.30633312463760376,
+   -0.00607549911364913,
+   0.3126881718635559,
+   0.2667015492916107,
+   -0.20732051134109497,
+   0.2343772053718567
+  ],
+  [
+   -0.39217835664749146,
+   0.2934165894985199,
+   -0.13000065088272095,
+   -0.229493647813797,
+   0.1901453733444214,
+   0.08167160302400589,
+   0.4110976457595825,
+   -0.8786040544509888,
+   -0.07487507909536362,
+   0.08050224184989929,
+   0.28822556138038635,
+   0.5769017934799194,
+   -0.4341055154800415,
+   0.6128114461898804,
+   0.20159584283828735,
+   -0.1733514964580536,
+   0.4418504536151886
+  ],
+  [
+   -0.18220852315425873,
+   0.21230217814445496,
+   0.1673566848039627,
+   0.45210811495780945,
+   0.6207841634750366,
+   -0.0802515521645546,
+   -0.6526843309402466,
+   0.6969937682151794,
+   0.504013180732727,
+   -0.23461668193340302,
+   0.1890319585800171,
+   -0.11106588691473007,
+   -0.29243215918540955,
+   0.362872451543808,
+   -0.7073871493339539,
+   0.14106318354606628,
+   0.11383544653654099
+  ],
+  [
+   -0.27169597148895264,
+   0.22423698008060455,
+   0.19751468300819397,
+   -0.03964961692690849,
+   0.05611806735396385,
+   -0.3487814962863922,
+   -0.11598698794841766,
+   0.5554549694061279,
+   0.2894868850708008,
+   -0.9492277503013611,
+   0.18856903910636902,
+   -0.7899731993675232,
+   -0.7249497771263123,
+   0.5754944682121277,
+   0.21656407415866852,
+   0.4839899241924286,
+   -0.6780637502670288
+  ]
+ ],
+ "b1": [
+  0.18079036474227905,
+  0.30666598677635193,
+  0.24999943375587463,
+  0.21266840398311615,
+  0.1814536601305008,
+  0.1364135593175888
+ ],
+ "W2": [
+  [
+   0.3807833790779114,
+   -0.5640851855278015,
+   0.49469855427742004,
+   0.5732942819595337,
+   -0.557025134563446,
+   -0.8566714525222778
+  ]
+ ],
+ "b2": [
+  0.053643785417079926
+ ],
+ "background": [
+  {
+   "age": 56.0,
+   "trestbps": 140.0,
+   "chol": 294.0,
+   "thalch": 153.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 35.0,
+   "trestbps": 150.0,
+   "chol": 264.0,
+   "thalch": 168.0,
+   "sex": "Male",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 50.0,
+   "trestbps": 160.0,
+   "chol": 0.0,
+   "thalch": 110.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": null,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 59.0,
+   "trestbps": 122.0,
+   "chol": 233.0,
+   "thalch": 117.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 59.0,
+   "trestbps": 154.0,
+   "chol": 0.0,
+   "thalch": 131.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 57.0,
+   "trestbps": 150.0,
+   "chol": 276.0,
+   "thalch": 112.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": true
+  },
+  {
+   "age": 64.0,
+   "trestbps": 128.0,
+   "chol": 263.0,
+   "thalch": 105.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 46.0,
+   "trestbps": 130.0,
+   "chol": 238.0,
+   "thalch": 90.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 50.0,
+   "trestbps": 150.0,
+   "chol": 243.0,
+   "thalch": 128.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 62.0,
+   "trestbps": 110.0,
+   "chol": 0.0,
+   "thalch": 120.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 37.0,
+   "trestbps": 118.0,
+   "chol": 240.0,
+   "thalch": 165.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 50.0,
+   "trestbps": 120.0,
+   "chol": 219.0,
+   "thalch": 158.0,
+   "sex": "Female",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 44.0,
+   "trestbps": 110.0,
+   "chol": 197.0,
+   "thalch": 177.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 69.0,
+   "trestbps": 122.0,
+   "chol": 216.0,
+   "thalch": 84.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": true,
+   "restecg": "lv hypertrophy",
+   "exang": true
+  },
+  {
+   "age": 38.0,
+   "trestbps": 115.0,
+   "chol": 0.0,
+   "thalch": 128.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 59.0,
+   "trestbps": 130.0,
+   "chol": 188.0,
+   "thalch": 124.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 54.0,
+   "trestbps": 160.0,
+   "chol": 312.0,
+   "thalch": 130.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 53.0,
+   "trestbps": 130.0,
+   "chol": 197.0,
+   "thalch": 152.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": true,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 64.0,
+   "trestbps": 110.0,
+   "chol": 0.0,
+   "thalch": 114.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": null,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 58.0,
+   "trestbps": 136.0,
+   "chol": 319.0,
+   "thalch": 152.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": true,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 49.0,
+   "trestbps": 130.0,
+   "chol": 341.0,
+   "thalch": 120.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 62.0,
+   "trestbps": 120.0,
+   "chol": 0.0,
+   "thalch": 134.0,
+   "sex": "Male",
+   "cp": "typical angina",
+   "fbs": null,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 74.0,
+   "trestbps": null,
+   "chol": 216.0,
+   "thalch": null,
+   "sex": "Male",
+   "cp": "typical angina",
+   "fbs": true,
+   "restecg": "normal",
+   "exang": null
+  },
+  {
+   "age": 45.0,
+   "trestbps": 132.0,
+   "chol": 297.0,
+   "thalch": 144.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 67.0,
+   "trestbps": 120.0,
+   "chol": 237.0,
+   "thalch": 71.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 61.0,
+   "trestbps": 130.0,
+   "chol": 330.0,
+   "thalch": 169.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 42.0,
+   "trestbps": 120.0,
+   "chol": 240.0,
+   "thalch": 194.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": true,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 52.0,
+   "trestbps": 125.0,
+   "chol": 272.0,
+   "thalch": 139.0,
+   "sex": "Female",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 55.0,
+   "trestbps": 120.0,
+   "chol": 0.0,
+   "thalch": 125.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 71.0,
+   "trestbps": 130.0,
+   "chol": 221.0,
+   "thalch": 115.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 53.0,
+   "trestbps": 140.0,
+   "chol": 216.0,
+   "thalch": 142.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 54.0,
+   "trestbps": 120.0,
+   "chol": 238.0,
+   "thalch": 154.0,
+   "sex": "Male",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 43.0,
+   "trestbps": 100.0,
+   "chol": 223.0,
+   "thalch": 142.0,
+   "sex": "Female",
+   "cp": "typical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 69.0,
+   "trestbps": null,
+   "chol": 271.0,
+   "thalch": null,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": null
+  },
+  {
+   "age": 54.0,
+   "trestbps": 140.0,
+   "chol": 216.0,
+   "thalch": 105.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 63.0,
+   "trestbps": 130.0,
+   "chol": 254.0,
+   "thalch": 147.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 60.0,
+   "trestbps": 152.0,
+   "chol": 0.0,
+   "thalch": 118.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 45.0,
+   "trestbps": 110.0,
+   "chol": 0.0,
+   "thalch": 138.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": null,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 54.0,
+   "trestbps": 160.0,
+   "chol": 305.0,
+   "thalch": 175.0,
+   "sex": "Male",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 46.0,
+   "trestbps": 115.0,
+   "chol": 0.0,
+   "thalch": 113.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 55.0,
+   "trestbps": 122.0,
+   "chol": 223.0,
+   "thalch": 100.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": true,
+   "restecg": "st-t abnormality",
+   "exang": false
+  },
+  {
+   "age": 52.0,
+   "trestbps": 112.0,
+   "chol": 342.0,
+   "thalch": 96.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 60.0,
+   "trestbps": 132.0,
+   "chol": 218.0,
+   "thalch": 140.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 40.0,
+   "trestbps": 140.0,
+   "chol": 199.0,
+   "thalch": 178.0,
+   "sex": "Male",
+   "cp": "typical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 63.0,
+   "trestbps": 96.0,
+   "chol": 305.0,
+   "thalch": 121.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": true
+  },
+  {
+   "age": 52.0,
+   "trestbps": 112.0,
+   "chol": 230.0,
+   "thalch": 160.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 58.0,
+   "trestbps": 180.0,
+   "chol": 393.0,
+   "thalch": 110.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 45.0,
+   "trestbps": 128.0,
+   "chol": 308.0,
+   "thalch": 170.0,
+   "sex": "Male",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 61.0,
+   "trestbps": 130.0,
+   "chol": 0.0,
+   "thalch": 77.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": null,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 32.0,
+   "trestbps": 118.0,
+   "chol": 529.0,
+   "thalch": 130.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 55.0,
+   "trestbps": 110.0,
+   "chol": 344.0,
+   "thalch": 160.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": false
+  },
+  {
+   "age": 45.0,
+   "trestbps": 135.0,
+   "chol": null,
+   "thalch": 110.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 66.0,
+   "trestbps": 146.0,
+   "chol": 278.0,
+   "thalch": 152.0,
+   "sex": "Female",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "lv hypertrophy",
+   "exang": false
+  },
+  {
+   "age": 64.0,
+   "trestbps": 140.0,
+   "chol": 335.0,
+   "thalch": 158.0,
+   "sex": "Male",
+   "cp": "non-anginal",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 62.0,
+   "trestbps": 138.0,
+   "chol": 294.0,
+   "thalch": 106.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": true,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 57.0,
+   "trestbps": 140.0,
+   "chol": 0.0,
+   "thalch": 120.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 54.0,
+   "trestbps": 130.0,
+   "chol": 253.0,
+   "thalch": 155.0,
+   "sex": "Female",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "st-t abnormality",
+   "exang": false
+  },
+  {
+   "age": 55.0,
+   "trestbps": 145.0,
+   "chol": 248.0,
+   "thalch": 96.0,
+   "sex": "Male",
+   "cp": "asymptomatic",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": true
+  },
+  {
+   "age": 32.0,
+   "trestbps": 110.0,
+   "chol": 225.0,
+   "thalch": 184.0,
+   "sex": "Male",
+   "cp": "atypical angina",
+   "fbs": false,
+   "restecg": "normal",
+   "exang": false
+  },
+  {
+   "age": 43.0,
+   "trestbps": 132.0,
+   "chol": 341.0,
+   "thalch": 136.0,
+   "sex": "Female",
+   "cp": "asymptomatic",
+   "fbs": true,
+   "restecg": "lv hypertrophy",
+   "exang": true
+  }
+ ],
+ "metrics": {
+  "validation": {
+   "n": 138,
+   "accuracy": 0.8043,
+   "precision": 0.7882,
+   "recall_sensitivity": 0.8816,
+   "specificity": 0.7097,
+   "f1": 0.8323,
+   "auroc": 0.8718,
+   "auroc_95ci": [
+    0.8042,
+    0.9302
+   ],
+   "auprc": 0.8785,
+   "brier": 0.1421,
+   "confusion_matrix": {
+    "tn": 44,
+    "fp": 18,
+    "fn": 9,
+    "tp": 67
+   }
+  },
+  "test": {
+   "n": 138,
+   "accuracy": 0.8188,
+   "precision": 0.7889,
+   "recall_sensitivity": 0.9221,
+   "specificity": 0.6885,
+   "f1": 0.8503,
+   "auroc": 0.8859,
+   "auroc_95ci": [
+    0.8226,
+    0.9402
+   ],
+   "auprc": 0.902,
+   "brier": 0.1389,
+   "confusion_matrix": {
+    "tn": 42,
+    "fp": 19,
+    "fn": 6,
+    "tp": 71
+   }
+  }
+ },
+ "data": {
+  "name": "UCI Heart Disease (Cleveland, Hungary, Switzerland, VA Long Beach)",
+  "url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "license": "CC BY 4.0",
+  "rows": 920,
+  "train": 644,
+  "validation": 138,
+  "test": 138,
+  "positive_rate": 0.5533
+ },
+ "test_probabilities_check": [
+  0.043154,
+  0.871988,
+  0.334508,
+  0.968486,
+  0.837728,
+  0.854619,
+  0.881546,
+  0.569764,
+  0.438458,
+  0.065829,
+  0.282663,
+  0.940132,
+  0.863311,
+  0.135483,
+  0.465836,
+  0.968829,
+  0.969279,
+  0.664773,
+  0.470765,
+  0.081736
+ ]
+}
