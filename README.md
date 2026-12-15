@@ -5,6 +5,11 @@ Group 10's final project for Applied Machine Learning (AAI595).
 
 By Rakshita Singh, Sankalp Khira and Lilian Wierzbicki.
 
+## Overview
+Heart disease is the leading cause of death in the United States. According to the CDC, one person dies every 34 seconds from cardiovascular disease. For our project, our goal is to assist in eliminating the pattern of late diagnosis. We designed an app that allows users to accurately receive information on their risk of heart disease from anywhere, at any time. We hope that it will give users a better understanding of their help and what their next steps should be moving forward. The app may even be able to act as an assisting tool for medical professionals to track the overall health history of their patients.
+
+The app takes information from users on their background, living habits, and symptoms. It uses the information to output a response stating whether they are at high or low risk of a heart condition. The AI has been trained using two datasets. The prediction model’s features are age, gender, symptom type, cholesterol level, fasting blood sugar, resting blood pressure, maximum heart rate, and lifestyle habits that increase risk. 
+
 ## What's in here
 
 | Folder / file | What it is |
